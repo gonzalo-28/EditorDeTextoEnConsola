@@ -23,51 +23,53 @@ public class Redaccion {
         //Continuar el nuevo guardado
         Scanner sc = new Scanner(System.in);
         String seguido = sc.nextLine();
-        
-        //Retroceder
-        boolean backORup = seguido.equals("-b") || seguido.equals("-u");
-        if(backORup) {
-            Pila<String> pila2 = new Pila();
-            
-            while(backORup) {
-                if(seguido.equals("-b")) {
-                    if(!metodosPila.only(txt.getGuardado())) {
-                        pila2.apilar(txt.getGuardado().desapilar());
-                        cima = metodosPila.cima(txt.getGuardado());
-                    } else {
-                        System.out.println("No se puede retroceder.\n");
-                    }
+        Pila<String> pila2 = new Pila();
+        boolean comando = false;
 
-                    
+        while(seguido.equals("-b") || seguido.equals("-u")) {
+            if(seguido.equals("-b")) {
+                if(!metodosPila.only(txt.getGuardado())) {
+                    pila2.apilar(txt.getGuardado().desapilar());
+                    cima = metodosPila.cima(txt.getGuardado());
                 } else {
-                    if(!pila2.estaVacia()) {
-                        cima = pila2.desapilar();
-                        txt.getGuardado().apilar(cima);
-                    } else {
-                        System.out.println("No se puede recuperar mas.\n");
-                    }
-                    
+                    System.out.println("No se puede retroceder.\n");
                 }
-                
-                carga(cima);
-                seguido = sc.nextLine();
-                
-                //actualización de la condición de comandos
-                backORup = seguido.equals("-b") || seguido.equals("-u");
-            }
-            
-            //Vaciar la segunda pila
-            while(!pila2.estaVacia()) {
-                txt.getGuardado().apilar(pila2.desapilar());
-                
-            }
-        }
-        
-        //Enter para obtener un nuevo guardado
-        if(!seguido.equals("")) {
-            String nuevo = cima + seguido;
-            txt.getGuardado().apilar(nuevo);
-        } 
 
+                    
+            } else {
+                if(!pila2.estaVacia()) {
+                    cima = pila2.desapilar();
+                    txt.getGuardado().apilar(cima);
+                } else {
+                    System.out.println("No se puede recuperar mas.\n");
+                }
+                    
+            }
+                
+            carga(cima);
+            seguido = sc.nextLine();
+            comando = true;
+
+        }
+
+        String nuevo;
+
+        if(comando) {
+            nuevo = txt.getGuardado().desapilar();
+        } else {
+            nuevo = metodosPila.cima(txt.getGuardado());
+        }
+
+        if(!seguido.equals("")) {
+            nuevo = nuevo + seguido;
+        }
+            
+        //Vaciar la segunda pila
+        while(!pila2.estaVacia()) {
+            txt.getGuardado().apilar(pila2.desapilar());
+        }
+
+        txt.getGuardado().apilar(nuevo);
+        
     }
 }
