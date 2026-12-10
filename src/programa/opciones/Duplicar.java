@@ -13,6 +13,10 @@ public class Duplicar {
             System.out.println("No hay ningun texto para duplicar.\n");
         } else {
             int i = Mostrar.main(lista, opcion);
+
+            if(i==0) {
+                return;
+            }
             
             Texto txt = lista.iesimo(i);
             

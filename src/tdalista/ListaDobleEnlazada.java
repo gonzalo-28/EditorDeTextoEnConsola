@@ -124,7 +124,14 @@ public class ListaDobleEnlazada {
             throw new RuntimeException("Error: posicion no valida!!");
         }
         if (pos == 1) {
-            cabeza = null;
+            if(longi == 1) {
+                ultimo = null;
+                cabeza = null;
+            } else {
+                cabeza = cabeza.getSgteNodo();
+                cabeza.setAntNodo(null);
+            }
+            
         } else if (pos == longi) {
             ultimo = ultimo.getAntNodo();
             ultimo.setSgteNodo(null);

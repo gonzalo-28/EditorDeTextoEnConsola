@@ -14,10 +14,16 @@ public class Mostrar {
         lista.mostrar();
         
         System.out.println("");
-        System.out.print("Escoge el numero del texto a cargar: ");
+        System.out.print("Escoge el numero del texto a " + opcion(opcion) + " (0 para cancelar): ");
         
         Scanner sc = new Scanner(System.in);
         int i = sc.nextInt();
+
+        if(i==0) {
+            System.out.println("No se escogio ningun texto. \n");
+            return 0;
+        }
+
         int max = lista.longitud();
         
         while(i>max) {

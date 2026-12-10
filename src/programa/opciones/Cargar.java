@@ -12,6 +12,10 @@ public class Cargar {
             
         } else {
             int i = Mostrar.main(lista, opcion);
+
+            if(i==0) {
+                return;
+            }
         
             Redaccion.main(lista.iesimo(i));
         }

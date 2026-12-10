@@ -10,6 +10,10 @@ public class Eliminar {
             
         } else {
             int i = Mostrar.main(lista, opcion);
+
+            if(i==0) {
+                return;
+            }
         
             lista.eliminar(i);
         }
