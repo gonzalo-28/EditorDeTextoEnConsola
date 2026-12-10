@@ -3,10 +3,10 @@ package programa.opciones;
 
 import java.util.Scanner;
 import tda.Pila;
-import tdalista.Texto;
+import tda.texto.Texto;
 import java.time.ZonedDateTime;
 import programa.Redaccion;
-import tdalista.ListaDobleEnlazada;
+import tda.ListaDobleEnlazada;
 
 public class Crear {
     public static void main(ListaDobleEnlazada lista) {

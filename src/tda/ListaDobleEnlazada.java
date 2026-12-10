@@ -1,4 +1,6 @@
-package tdalista;
+package tda;
+
+import tda.texto.Texto;
 
 public class ListaDobleEnlazada {
 

@@ -5,8 +5,8 @@ import programa.opciones.Cargar;
 import programa.opciones.Crear;
 import programa.opciones.Duplicar;
 import programa.opciones.Eliminar;
-import tdalista.ListaDobleEnlazada;
-import tdalista.Texto;
+import tda.ListaDobleEnlazada;
+import tda.texto.Texto;
 
 public class LlamadaOpciones {
     public static void main(int opcion, ListaDobleEnlazada lista) {

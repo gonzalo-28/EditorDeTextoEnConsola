@@ -4,11 +4,11 @@ package test;
 import java.util.Scanner;
 import programa.LlamadaOpciones;
 import programa.Menu;
-import tdalista.ListaDobleEnlazada;
+import tda.ListaDobleEnlazada;
 
-import tdalista.Texto;
+import tda.texto.Texto;
 
-public class testeo {
+public class Testeo {
     
     public static void main(String[] args) {
         int opcion = 0;

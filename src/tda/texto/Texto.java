@@ -1,5 +1,5 @@
 
-package tdalista;
+package tda.texto;
 
 import tda.Pila;
 

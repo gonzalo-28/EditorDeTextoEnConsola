@@ -4,8 +4,8 @@ package programa.opciones;
 import java.time.ZonedDateTime;
 import tda.Pila;
 import tda.metodosPila;
-import tdalista.ListaDobleEnlazada;
-import tdalista.Texto;
+import tda.ListaDobleEnlazada;
+import tda.texto.Texto;
 
 public class Duplicar {
     public static void main(ListaDobleEnlazada lista, int opcion) {

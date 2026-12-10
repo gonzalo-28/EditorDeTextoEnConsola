@@ -4,7 +4,7 @@ package programa;
 import java.util.Scanner;
 import tda.Pila;
 import tda.metodosPila;
-import tdalista.Texto;
+import tda.texto.Texto;
 
 public class Redaccion {
     public static void carga(String cima) {

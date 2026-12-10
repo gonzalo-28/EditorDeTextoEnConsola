@@ -3,7 +3,7 @@ package programa.opciones;
 
 import java.util.Scanner;
 import programa.Redaccion;
-import tdalista.ListaDobleEnlazada;
+import tda.ListaDobleEnlazada;
 
 public class Cargar {
     public static void main(ListaDobleEnlazada lista, int opcion) {

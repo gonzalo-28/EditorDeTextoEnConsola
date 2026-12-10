@@ -2,7 +2,7 @@
 package programa.opciones;
 
 import java.util.Scanner;
-import tdalista.ListaDobleEnlazada;
+import tda.ListaDobleEnlazada;
 
 
 public class Mostrar {

@@ -1,7 +1,7 @@
 
 package programa.opciones;
 
-import tdalista.ListaDobleEnlazada;
+import tda.ListaDobleEnlazada;
 
 public class Eliminar {
     public static void main(ListaDobleEnlazada lista, int opcion) {

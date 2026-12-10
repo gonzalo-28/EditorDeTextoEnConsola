@@ -1,4 +1,4 @@
-package tdalista;
+package tda;
 
 public class NodoDoble<Texto> {
     // Atributos
